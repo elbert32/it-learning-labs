@@ -10,8 +10,8 @@ This portfolio records my learning process: the problem, evidence, diagnosis, co
 | --- | --- | --- | --- |
 | 2026-10-16 | [001 — Incorrect default gateway](networking/001-default-gateway.md) | ChatGPT command-line simulation | IPv4, subnets, default gateways, ipconfig, ping, netsh |
 | 2026-10-22 | [002 — IPv4 addressing and DNS troubleshooting](networking/002-ip-addressing-dns-troubleshooting.md) | Guided conversational paper lab; no live tests | IPv4, /26 subnetting, IP conflicts, gateways, DNS, verification planning |
-
 | 2026-10-31 | [003 — Small office network](networking/003-office-network/README.md) | Cisco Packet Tracer 9.0.1 | Static IPv4, switch management, DNS, HTTP, ping, troubleshooting |
+| 2026-11-10 | [004 — Sales and IT VLAN network](networking/004-sales-it-vlan-lab/README.md) | Cisco Packet Tracer 9.0.1 | VLANs, 802.1Q trunking, router-on-a-stick, DHCP, inter-VLAN routing, ping, troubleshooting |
 
 ## Add a lab
 
