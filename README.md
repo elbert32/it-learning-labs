@@ -13,6 +13,8 @@ This portfolio records my learning process: the problem, evidence, diagnosis, co
 | 2026-10-31 | [003 — Small office network](networking/003-office-network/README.md) | Cisco Packet Tracer 9.0.1 | Static IPv4, switch management, DNS, HTTP, ping, troubleshooting |
 | 2026-11-10 | [004 — Sales and IT VLAN network](networking/004-sales-it-vlan-lab/README.md) | Cisco Packet Tracer 9.0.1 | VLANs, 802.1Q trunking, router-on-a-stick, DHCP, inter-VLAN routing, ping, troubleshooting |
 
+| 2026-11-13 | [005 — Small hotel network and guest ACL](networking/005-hotel-guest-acl-lab/README.md) | Cisco Packet Tracer | VLANs, trunking, router-on-a-stick, DHCP, extended ACLs, implicit deny troubleshooting, verification |
+
 ## Add a lab
 
 1. Open [the lab template](templates/lab-template.md) and copy its text.
